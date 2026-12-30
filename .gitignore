@@ -2,7 +2,6 @@ node_modules
 dist
 dist-ssr
 *.local
-frames/
 frames.zip
 frames.zip.zip
 .DS_Store
