@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="bg-black text-[#F6EBDD]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <title>SPARK — Flash-Chilled Iced Coffee</title>
+    <meta
+      name="description"
+      content="SPARK is a flash-chilled single-origin iced coffee bar serving double ristretto over clear hand-cut ice."
+    />
+    <link rel="canonical" href="https://sparkcoffee.example/" />
+
+    <!-- Favicon & Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="preload"
+      as="image"
+      href="/frames/mobile/frame-001.webp"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/frames/desktop/frame-001.webp"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SPARK" />
+    <meta property="og:title" content="SPARK — Flash-Chilled Iced Coffee" />
+    <meta
+      property="og:description"
+      content="Zero dilution. Pure chill. Explore the SPARK flash-chilled espresso sequence, cold bar menu, and flagship hours."
+    />
+    <meta property="og:url" content="https://sparkcoffee.example/" />
+    <meta property="og:image" content="https://sparkcoffee.example/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SPARK flash-chilled iced coffee splash on black" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SPARK — Flash-Chilled Iced Coffee" />
+    <meta
+      name="twitter:description"
+      content="Flash-chilled single-origin espresso poured over tempered crystal ice."
+    />
+    <meta name="twitter:image" content="https://sparkcoffee.example/og-image.jpg" />
+
+    <!-- Structured Data (replace [PLACEHOLDER] values before launch) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "SPARK",
+        "description": "Flash-chilled single-origin espresso over clear hand-cut ice.",
+        "url": "https://sparkcoffee.example/",
+        "image": "https://sparkcoffee.example/og-image.jpg",
+        "servesCuisine": "Specialty Coffee",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "[PLACEHOLDER STREET ADDRESS]",
+          "addressLocality": "[PLACEHOLDER CITY]",
+          "addressCountry": "[PLACEHOLDER COUNTRY]"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "07:30",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday"],
+            "opens": "08:30",
+            "closes": "20:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-black text-[#F6EBDD] antialiased selection:bg-[#C8832F] selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

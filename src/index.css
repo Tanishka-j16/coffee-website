@@ -1,0 +1,114 @@
+@import 'tailwindcss';
+
+:root {
+  --color-black: #000000;
+  --color-espresso: #3a1f0e;
+  --color-caramel: #c8832f;
+  --color-caramel-hover: #d9943e;
+  --color-latte: #e9c79a;
+  --color-milk: #f6ebdd;
+
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --font-body:
+    'Manrope Variable', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --type-display-xl: clamp(2.75rem, 6.2vw, 6.25rem);
+  --type-display-lg: clamp(2rem, 4.1vw, 4rem);
+  --type-display-md: clamp(1.5rem, 2.4vw, 2.375rem);
+  --type-title-sm: clamp(1.125rem, 1.4vw, 1.375rem);
+  --type-body: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+  --type-caption: clamp(0.75rem, 0.72rem + 0.14vw, 0.875rem);
+  --measure-max: 64ch;
+
+  --space-unit: 8px;
+  --grid-container-max: 1360px;
+
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-fast: 200ms;
+  --motion-medium: 500ms;
+  --motion-slow: 900ms;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-black);
+    color: var(--color-milk);
+    font-family: var(--font-body);
+    font-size: 16px;
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-black);
+    color: var(--color-milk);
+    font-family: var(--font-body);
+    font-size: var(--type-body);
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: 'opsz' 72;
+  }
+
+  p {
+    max-width: var(--measure-max);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-caramel);
+    outline-offset: 3px;
+  }
+}
+
+.spark-container {
+  width: 100%;
+  max-width: var(--grid-container-max);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+@media (min-width: 768px) {
+  .spark-container {
+    padding-inline: 32px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .spark-container {
+    padding-inline: 48px;
+  }
+}
+
+.spark-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .spark-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.motion-fast {
+  transition-timing-function: var(--motion-ease);
+  transition-duration: var(--motion-fast);
+}
+
+.motion-medium {
+  transition-timing-function: var(--motion-ease);
+  transition-duration: var(--motion-medium);
+}
+
+.motion-slow {
+  transition-timing-function: var(--motion-ease);
+  transition-duration: var(--motion-slow);
+}
